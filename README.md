@@ -1,11 +1,11 @@
 <div align="center">
 
-# 안녕하세요, 백엔드 개발자 조수연입니다 👋
+# 안녕하세요, 백엔드 개발자 조수연입니다 
 
 **현장의 문제를 시스템으로 해결하는 4년 차 Backend Developer**  
 Java · Spring / eGovFrame 기반의 공공·기업 시스템 구축 및 R&D 프로젝트를 수행하고 있습니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-josooyeonn.github.io-0284C7?style=flat-square&logo=googlechrome&logoColor=white)](https://josooyeon.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-josooyeonn.github.io-0284C7?style=flat-square&logo=googlechrome&logoColor=white)]([https://josooyeon.github.io](https://josooyeonn.github.io/Josooyeon.github.io/))
 [![Gmail](https://img.shields.io/badge/Gmail-jjoryang.mr%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:jjoryang.mr@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Josooyeonn-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Josooyeonn)
 
